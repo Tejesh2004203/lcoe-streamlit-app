@@ -1,0 +1,6 @@
+numpy
+pandas
+streamlit>=1.52
+plotly
+openpyxl
+matplotlib

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
+.streamlit/secrets.toml
+# Excel lock files and temporary copies
+~$*
+*.tmp
+# Raw source data kept locally (large)
+Data Sets/
+ai_transcripts/
+# Not for GitHub: zip copy of the folder, local archive of superseded files
+2_UK_Model.zip
+*.zip
+2_UK_Model/archive_2026-11-29_pre_rebuild/
